@@ -1,0 +1,7 @@
+# Dépendances de base (mode démo — fonctionne partout, sans GPU)
+Pillow>=10.0
+numpy>=1.24
+
+# Optionnel : export vidéo en .mp4 (sinon, repli automatique en .gif)
+imageio>=2.31
+imageio-ffmpeg>=0.4
