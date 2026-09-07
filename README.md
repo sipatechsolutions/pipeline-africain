@@ -14,6 +14,26 @@ sont proposés.
 
 ---
 
+## 🖼️ Aperçu
+
+Exemples générés par le pipeline (moteur `demo`, un style par image) :
+
+| Sahel | Kente | Ndebele |
+|:---:|:---:|:---:|
+| ![Style Sahel](docs/images/sahel.png) | ![Style Kente](docs/images/kente.png) | ![Style Ndebele](docs/images/ndebele.png) |
+| _« un marché animé au lever du soleil »_ | _« un motif textile traditionnel »_ | _« une peinture murale géométrique »_ |
+
+| Adinkra | Bogolan (mudcloth) | Vidéo (effet Ken Burns) |
+|:---:|:---:|:---:|
+| ![Style Adinkra](docs/images/adinkra.png) | ![Style Bogolan](docs/images/mudcloth.png) | ![Démo vidéo](docs/images/demo-video.gif) |
+| _« des symboles de sagesse akan »_ | _« un tissu bogolan malien »_ | _« un baobab au coucher du soleil »_ |
+
+> Ces visuels sont produits **sans GPU ni modèle lourd**, par le moteur procédural
+> (`demo`). Avec le moteur `diffusion` (Stable Diffusion), les mêmes prompts
+> produisent des images photoréalistes.
+
+---
+
 ## ✨ Fonctionnalités
 
 - **Texte → Image** : génération d'images à partir d'un prompt, avec 5 styles africains prédéfinis.
