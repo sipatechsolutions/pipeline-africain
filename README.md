@@ -1,5 +1,11 @@
 # Pipeline Africain 🎨🎬
 
+[![Tests](https://github.com/sipatechsolutions/pipeline-africain/actions/workflows/tests.yml/badge.svg)](https://github.com/sipatechsolutions/pipeline-africain/actions/workflows/tests.yml)
+![Python](https://img.shields.io/badge/python-3.9%2B-blue)
+![Licence : MIT](https://img.shields.io/badge/licence-MIT-green)
+
+🇬🇧 [English version](README.en.md)
+
 **Un pipeline en Python qui génère des images et des vidéos au style africain à partir de simples prompts texte.**
 
 À partir d'une phrase comme _« un marché animé au lever du soleil »_, le pipeline
@@ -44,7 +50,7 @@ Exemples générés par le pipeline (moteur `demo`, un style par image) :
   - `diffusion` — vrai modèle *texte → image* (Stable Diffusion via `diffusers`), optionnel.
 - **Reproductibilité** : contrôle par graine (`--seed`) et export des **métadonnées JSON** de chaque génération.
 - **Interface en ligne de commande** claire, et **API Python** utilisable comme bibliothèque.
-- **Tests** inclus (`pytest`).
+- **Tests automatisés** (`pytest`), lancés à chaque push avec GitHub Actions (Python 3.9 à 3.12).
 
 ---
 
@@ -88,7 +94,7 @@ d'images écrite à une cadence donnée. Le pipeline rend ces concepts concrets.
 | Génération de vidéo | **imageio** / **imageio-ffmpeg** (MP4), Pillow (GIF) |
 | Modèle texte → image (optionnel) | **Stable Diffusion** via **diffusers**, **PyTorch**, **transformers** |
 | CLI | **argparse** |
-| Tests | **pytest** |
+| Tests et CI | **pytest**, **GitHub Actions** |
 
 ---
 
@@ -252,8 +258,10 @@ pip install pytest
 pytest -q
 ```
 
-Les tests couvrent la construction du prompt, la gestion des styles, la
-production des fichiers et la **reproductibilité** (même graine → même image).
+Les tests couvrent la gestion des styles, la construction du prompt, le module
+vidéo (nombre de frames, dimensions, export), l'interface en ligne de commande,
+le pipeline de bout en bout et la **reproductibilité** (même graine → même image).
+Ils sont lancés automatiquement à chaque push et pull request via GitHub Actions.
 
 ---
 
