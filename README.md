@@ -1,7 +1,7 @@
 # Pipeline Africain 🎨🎬
 
 [![Tests](https://github.com/sipatechsolutions/pipeline-africain/actions/workflows/tests.yml/badge.svg)](https://github.com/sipatechsolutions/pipeline-africain/actions/workflows/tests.yml)
-![Python](https://img.shields.io/badge/python-3.9%2B-blue)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Licence : MIT](https://img.shields.io/badge/licence-MIT-green)
 
 🇬🇧 [English version](README.en.md)
@@ -50,7 +50,7 @@ Exemples générés par le pipeline (moteur `demo`, un style par image) :
   - `diffusion` — vrai modèle *texte → image* (Stable Diffusion via `diffusers`), optionnel.
 - **Reproductibilité** : contrôle par graine (`--seed`) et export des **métadonnées JSON** de chaque génération.
 - **Interface en ligne de commande** claire, et **API Python** utilisable comme bibliothèque.
-- **Tests automatisés** (`pytest`), lancés à chaque push avec GitHub Actions (Python 3.9 à 3.12).
+- **Tests automatisés** (`pytest`), lancés à chaque push avec GitHub Actions (Python 3.10 à 3.13).
 
 ---
 
@@ -89,7 +89,7 @@ d'images écrite à une cadence donnée. Le pipeline rend ces concepts concrets.
 
 | Domaine | Outils |
 |---|---|
-| Langage | **Python 3.9+** |
+| Langage | **Python 3.10+** |
 | Traitement d'images | **Pillow (PIL)**, **NumPy** |
 | Génération de vidéo | **imageio** / **imageio-ffmpeg** (MP4), Pillow (GIF) |
 | Modèle texte → image (optionnel) | **Stable Diffusion** via **diffusers**, **PyTorch**, **transformers** |
